@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\AirportApp\\TicketSellingModule\\TicketSellingModule.csproj": {}
+    "D:\\AirportManagementApp\\TicketSellingModule\\TicketSellingModule.csproj": {}
   },
   "projects": {
-    "D:\\AirportApp\\TicketSellingModule\\TicketSellingModule.csproj": {
+    "D:\\AirportManagementApp\\TicketSellingModule\\TicketSellingModule.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\AirportApp\\TicketSellingModule\\TicketSellingModule.csproj",
+        "projectUniqueName": "D:\\AirportManagementApp\\TicketSellingModule\\TicketSellingModule.csproj",
         "projectName": "TicketSellingModule",
-        "projectPath": "D:\\AirportApp\\TicketSellingModule\\TicketSellingModule.csproj",
+        "projectPath": "D:\\AirportManagementApp\\TicketSellingModule\\TicketSellingModule.csproj",
         "packagesPath": "C:\\Users\\Teo\\.nuget\\packages\\",
-        "outputPath": "D:\\AirportApp\\TicketSellingModule\\obj\\",
+        "outputPath": "D:\\AirportManagementApp\\TicketSellingModule\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

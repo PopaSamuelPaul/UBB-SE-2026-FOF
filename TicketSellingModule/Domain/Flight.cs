@@ -6,11 +6,15 @@ using System.Threading.Tasks;
 
 namespace TicketSellingModule.Domain
 {
-    internal class Flight
+    public class Flight
     {
         public int Id { get; set; }
         public DateTime Date { get; set; }
         public string FlightNumber{ get; set; }
+        public int RouteId { get; set; } 
+        public int RunwayId { get; set; } 
+        public int GateId { get; set; }   
+
         private List<Employee> Employees = new List<Employee>();
         public List<Employee> GetParticipatingEmployees()
         {

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "5h8aWRsYJbw=",
+  "dgSpecHash": "C/HI/CZpYfs=",
   "success": true,
-  "projectFilePath": "D:\\AirportApp\\TicketSellingModule\\TicketSellingModule.csproj",
+  "projectFilePath": "D:\\AirportManagementApp\\TicketSellingModule\\TicketSellingModule.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Teo\\.nuget\\packages\\microsoft.bcl.cryptography\\8.0.0\\microsoft.bcl.cryptography.8.0.0.nupkg.sha512",
     "C:\\Users\\Teo\\.nuget\\packages\\microsoft.data.sqlclient\\7.0.0\\microsoft.data.sqlclient.7.0.0.nupkg.sha512",
