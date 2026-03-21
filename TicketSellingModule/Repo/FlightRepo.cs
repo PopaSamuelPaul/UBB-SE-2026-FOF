@@ -162,7 +162,7 @@ namespace TicketSellingModule.Repo
                     command.Parameters.AddWithValue("@Id", id);
                     command.ExecuteNonQuery();
                 }
-            }
+            }   
         }
 
     }
